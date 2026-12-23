@@ -86,7 +86,7 @@
   '<section class="s dark" data-tone="dark"><div class="eyebrow">Pre-sale of the year</div><h2>Wild Turkey Austin Nichols Archives Gold Foil</h2><div class="big">1,600+</div>'+
     '<p class="sub">bottles claimed before release. The Macallan Time : Space Sherry Cask took second.</p><p class="src">Pre-order bottles, 2026.</p></section>'+
 
-  '<section class="s dark" data-tone="dark"><div class="eyebrow">Brand stores, built with AccelPay</div><div class="big">90</div><h2>new brand stores made their first sale in 2026.</h2><div class="duo">'+
+  '<section class="s dark" data-tone="dark"><div class="eyebrow">Brand stores, built with AccelPay</div><div class="eyebrow" style="color:#F3EEE6;letter-spacing:.08em;font-size:15px">Nearly</div><div class="big" style="margin-top:-10px">100</div><h2>brands had their first sales ever online with us in 2026.</h2><div class="duo">'+
     '<div class="tile"><div class="k">6 days</div><p>from first order to $10K, the fastest of the year</p></div><div class="tile"><div class="k">26 days</div><p>from first order to $100K</p></div></div>'+
     '<p class="src">AccelPay brand stores. Days counted from each brand\'s first order.</p></section>'+
 
@@ -139,5 +139,5 @@
   [].slice.call(root.querySelectorAll('.guess')).forEach(function(g){var opts=[].slice.call(g.querySelectorAll('.opt'));opts.forEach(function(o){o.addEventListener('click',function(){opts.forEach(function(x){x.disabled=true;if(x.hasAttribute('data-right'))x.classList.add('right')});if(!o.hasAttribute('data-right'))o.classList.add('wrong');g.classList.add('done');});});});
   [].slice.call(root.querySelectorAll('[data-share]')).forEach(function(b){b.addEventListener('click',function(){var u=location.href;if(navigator.share){navigator.share({title:'2026, Uncorked',url:u}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(u);b.textContent='Link copied'}});});
   var restart=document.querySelector('[data-restart]'); if(restart) restart.addEventListener('click',function(){show(0);root.scrollIntoView({behavior:'smooth',block:'center'})});
-  show(0);
+  show(parseInt(new URLSearchParams(location.search).get('s'),10)||0);
 })();

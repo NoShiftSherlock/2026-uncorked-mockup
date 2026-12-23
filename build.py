@@ -12,6 +12,7 @@ STATIC='''<section class="static" aria-label="2026, Uncorked in text">
 <div><h3>Timing</h3><ul><li>Busiest day: Thursday, January 29 (Veuve Clicquot Puffy edition drop)</li><li>Busiest hour: Friday at 4pm. Weekday afternoons carry the week</li><li>Father's Day beat Mother's Day by 12%</li></ul></div>
 <div><h3>Places</h3><ul><li>New York: 25% of orders, then California 11% and Florida 8%</li><li>Top cities: New York, Brooklyn, Chicago, Miami, Washington, DC</li></ul></div>
 <div><h3>Drinks and reading</h3><ul><li>Recipe of the year: Cointreau Original Margarita</li><li>Pre-sale of the year: Wild Turkey Austin Nichols Archives Gold Foil, 1,600+ bottles</li><li>Most-read story: the Drink Holidays Calendar</li></ul></div>
+<div><h3>Brands</h3><ul><li>Nearly 100 brands had their first sales ever online with us in 2026</li><li>Fastest new store to $10K: 6 days. To $100K: 26 days</li></ul></div>
 </div>
 <p><button class="btn" type="button" data-restart>Play the story again</button></p>
 </section>'''

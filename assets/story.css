@@ -41,6 +41,7 @@
 .uc .dark .src{color:var(--muted-dark)}
 .uc .gold .src{color:#3A2E18}
 .uc .push{margin-top:auto}
+.uc h1,.uc h2,.uc .big,.uc .k,.uc .n{font-variant-numeric:lining-nums}
 .uc .rank{list-style:none;margin:0;padding:0;display:grid;gap:9px}
 .uc .rank li{display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:baseline;padding-bottom:9px;border-bottom:1px solid var(--line)}
 .uc .dark .rank li{border-color:#4A4540}
