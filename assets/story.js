@@ -86,7 +86,7 @@
   '<section class="s dark" data-tone="dark"><div class="eyebrow">Pre-sale of the year</div><h2>Wild Turkey Austin Nichols Archives Gold Foil</h2><div class="big">1,600+</div>'+
     '<p class="sub">bottles claimed before release. The Macallan Time : Space Sherry Cask took second.</p><p class="src">Pre-order bottles, 2026.</p></section>'+
 
-  '<section class="s dark" data-tone="dark"><div class="eyebrow">Brand stores, built with AccelPay</div><div class="eyebrow" style="color:#F3EEE6;letter-spacing:.08em;font-size:15px">Nearly</div><div class="big" style="margin-top:-10px">100</div><h2>brands had their first sales ever online with us in 2026.</h2><div class="duo">'+
+  '<section class="s dark" data-tone="dark"><div class="eyebrow">Brand stores, built with AccelPay</div><div class="eyebrow" style="color:#FFFFFF;letter-spacing:.08em;font-size:15px">Nearly</div><div class="big" style="margin-top:-10px">100</div><h2>brands had their first sales ever online with us in 2026.</h2><div class="duo">'+
     '<div class="tile"><div class="k">6 days</div><p>from first order to $10K, the fastest of the year</p></div><div class="tile"><div class="k">26 days</div><p>from first order to $100K</p></div></div>'+
     '<p class="src">AccelPay brand stores. Days counted from each brand\'s first order.</p></section>'+
 
@@ -124,7 +124,7 @@
   // day-by-hour grid (Mon..Sun x 0..23 ET, relative)
   var H=[[0.12,0.06,0.05,0.04,0.04,0.04,0.11,0.14,0.34,0.54,0.61,0.72,0.77,0.82,0.71,0.78,0.81,0.81,0.76,0.62,0.49,0.38,0.25,0.18],[0.11,0.09,0.05,0.03,0.05,0.07,0.11,0.19,0.35,0.6,0.57,0.75,0.84,0.89,0.86,0.83,0.8,0.83,0.83,0.6,0.49,0.38,0.28,0.18],[0.1,0.07,0.06,0.04,0.04,0.07,0.11,0.24,0.41,0.56,0.69,0.79,0.85,0.88,0.83,0.89,0.91,0.95,0.79,0.62,0.51,0.41,0.28,0.21],[0.14,0.12,0.07,0.04,0.04,0.05,0.13,0.25,0.41,0.53,0.7,0.84,0.81,0.97,0.83,0.88,0.83,0.86,0.81,0.68,0.52,0.42,0.29,0.24],[0.15,0.09,0.07,0.06,0.06,0.07,0.13,0.23,0.47,0.5,0.61,0.82,0.92,0.91,0.9,0.97,1.0,0.9,0.87,0.67,0.49,0.38,0.26,0.21],[0.17,0.09,0.06,0.04,0.03,0.06,0.07,0.17,0.26,0.43,0.45,0.58,0.55,0.7,0.72,0.7,0.75,0.8,0.72,0.58,0.49,0.47,0.26,0.18],[0.1,0.08,0.05,0.04,0.04,0.04,0.05,0.13,0.18,0.29,0.44,0.42,0.48,0.53,0.56,0.56,0.68,0.65,0.57,0.5,0.35,0.36,0.25,0.2]];
   var D=['M','T','W','T','F','S','S'],heat=root.querySelector('.heat'),html='';
-  for(var d=0;d<7;d++){html+='<span class="lab">'+D[d]+'</span>';for(var h=0;h<24;h++){var v=H[d][h];html+='<span class="c'+(v===1?' peak':'')+'" style="background:rgba(184,146,74,'+(0.06+v*0.94).toFixed(2)+')"></span>';}}
+  for(var d=0;d<7;d++){html+='<span class="lab">'+D[d]+'</span>';for(var h=0;h<24;h++){var v=H[d][h];html+='<span class="c'+(v===1?' peak':'')+'" style="background:rgba(255,255,255,'+(0.05+v*0.75).toFixed(2)+')"></span>';}}
   heat.innerHTML=html+'<span></span><span class="hr">12a</span><span class="hr">6a</span><span class="hr">12p</span><span class="hr">6p</span>';
 
   var screens=[].slice.call(root.querySelectorAll('.s')),bars=root.querySelector('.bars'),hint=root.querySelector('.hint'),i=0;

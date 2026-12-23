@@ -1,6 +1,6 @@
 import pathlib
 D=pathlib.Path(__file__).parent
-FONTS='<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:wght@400;600;700&family=Manrope:wght@400;600;700&display=swap">'
+FONTS='<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@600&family=Source+Sans+3:wght@400;600;700&family=Manrope:wght@400;600;700&display=swap">'
 BANNER='<div class="mock">Mockup for team review, not live. Numbers are Jan 1 to Nov 6, 2026 and get replaced by the full-year rerun on Jan 1. Buttons are placeholders.</div>'
 STATIC='''<section class="static" aria-label="2026, Uncorked in text">
 <h2>2026, Uncorked: the year in review</h2>
@@ -16,10 +16,10 @@ STATIC='''<section class="static" aria-label="2026, Uncorked in text">
 </div>
 <p><button class="btn" type="button" data-restart>Play the story again</button></p>
 </section>'''
-STORY=lambda site:f'<div class="uc"><div class="wrap"><div class="top"><b style="letter-spacing:.12em;text-transform:uppercase;font-size:12px;color:#22201E">2026, Uncorked</b><span>Tap or use arrow keys</span></div><div class="stage" id="uc-stage" data-site="{site}" data-tone="dark" aria-roledescription="story" aria-live="polite"></div>{STATIC}</div></div>'
+STORY=lambda site:f'<div class="uc"><div class="wrap"><div class="top"><b style="letter-spacing:.12em;text-transform:uppercase;font-size:12px;color:#FF6A1F">2026, Uncorked</b><span>Tap or use arrow keys</span></div><div class="stage" id="uc-stage" data-site="{site}" data-tone="dark" aria-roledescription="story" aria-live="polite"></div>{STATIC}</div></div>'
 def page(title,desc,css,body,depth='../'):
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>{title}</title><meta name="description" content="{desc}">{FONTS}<link rel="stylesheet" href="{depth}assets/story.css"><style>{css}
-.mock{{background:#1E1B17;color:#F3EEE6;font:600 13px/1.4 "Source Sans 3",Arial,sans-serif;text-align:center;padding:8px 16px}}</style></head><body>{BANNER}{body}<script src="{depth}assets/story.js"></script></body></html>'''
+.mock{{background:#121213;color:#EEEEEE;border-bottom:1px solid #2A2A2C;font:600 13px/1.4 "Plus Jakarta Sans",Arial,sans-serif;text-align:center;padding:8px 16px}}</style></head><body>{BANNER}{body}<script src="{depth}assets/story.js"></script></body></html>'''
 
 AP_CSS='''body{margin:0;background:#fff;color:#120408;font-family:Manrope,Arial,sans-serif}
 .apnav{display:flex;align-items:center;justify-content:space-between;max-width:1280px;margin:0 auto;padding:28px 40px}
@@ -30,7 +30,7 @@ AP_CSS='''body{margin:0;background:#fff;color:#120408;font-family:Manrope,Arial,
 .aphero .crumb{font-size:13px;color:#71686B;margin-bottom:14px}
 .aphero h1{font-size:56px;line-height:1.02;margin:0 0 14px;font-weight:700;letter-spacing:-.5px}
 .aphero p{font-size:19px;color:#71686B;margin:0}
-.apband{background:#ECE6DC;padding:40px 16px 56px}
+.apband{background:#0B0B0C;padding:40px 16px 56px}
 .apcta{max-width:1120px;margin:56px auto;background:#120408;color:#fff;border-radius:24px;padding:48px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
 .apcta h2{font-size:36px;margin:0 0 8px}.apcta p{margin:0;color:#A09B9C}
 .apcta a{background:#FB4B4E;color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:15px 28px}
@@ -54,7 +54,7 @@ RB_CSS='''body{margin:0;background:#f7f5f3;color:#353535;font-family:"Source San
 .rbhero .crumb{font-size:13px;color:#616161;margin-bottom:12px;letter-spacing:.04em}
 .rbhero h1{font-family:"Cormorant Garamond",Georgia,serif;font-size:60px;line-height:1;font-weight:600;margin:0 0 12px}
 .rbhero p{font-size:18px;color:#616161;margin:0}
-.rbband{padding:10px 16px 56px}
+.rbband{background:#0B0B0C;padding:40px 16px 56px}
 .rbshop{max-width:1180px;margin:0 auto 60px;padding:0 24px}
 .rbshop h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:38px;font-weight:600;text-align:center;margin:0 0 22px}
 .rbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
@@ -77,14 +77,14 @@ RB_BODY=f'''<div class="rbpromo">Same-day delivery and nationwide shipping</div>
 <section class="rbbrands" id="brands"><h2>Sell your brand on ReserveBar</h2><p>List on ReserveBar.com and the Minibar Delivery app, or add our checkout to your own site. 3,500+ licensed retail stores shipping to 40+ states.</p><a href="#">Work with ReserveBar</a></section>
 <footer class="rbfoot">Please enjoy responsibly. You must be 21 or older to purchase alcohol. © 2026 ReserveBar</footer>'''
 
-IDX_CSS='''body{margin:0;background:#ECE6DC;color:#22201E;font-family:"Source Sans 3",Arial,sans-serif}
+IDX_CSS='''body{margin:0;background:#0B0B0C;color:#EEEEEE;font-family:"Plus Jakarta Sans",Arial,sans-serif}
 main{max-width:880px;margin:0 auto;padding:48px 24px;display:grid;gap:22px}
-h1{font-family:"Cormorant Garamond",Georgia,serif;font-size:56px;font-weight:600;margin:0;line-height:1}
+h1{font-size:56px;font-weight:700;letter-spacing:-.03em;color:#fff;margin:0;line-height:1}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
-.card{background:#fff;border-radius:18px;padding:24px;display:grid;gap:10px;text-decoration:none;color:inherit;box-shadow:0 10px 30px rgba(40,30,15,.1)}
-.card b{font-size:20px}.card span{color:#6E675F}.card em{color:#B8924A;font-style:normal;font-weight:700}
+.card{background:#121213;border:1px solid #2A2A2C;border-radius:18px;padding:24px;display:grid;gap:10px;text-decoration:none;color:inherit}
+.card b{font-size:20px;color:#fff}.card span{color:#999}.card em{color:#FF6A1F;font-style:normal;font-weight:700}
 ul{margin:0;padding-left:20px;display:grid;gap:6px}'''
-IDX_BODY='''<main><div style="font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#B8924A">Page mockups for team review</div><h1>2026, Uncorked</h1>
+IDX_BODY='''<main><div style="font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#FF6A1F">Page mockups for team review</div><h1>2026, Uncorked</h1>
 <p>How the year-in-review story will look on each site at launch, the week of January 4. Tap through the story on either page; it works the same on phone and desktop.</p>
 <div class="cards"><a class="card" href="accelpay/"><b>accelpay.io/2026-uncorked</b><span>For brands. Ends with "Plan your 2027 launches" and the holiday report.</span><em>Open mockup</em></a>
 <a class="card" href="reservebar/"><b>reservebar.com/experiences/2026-uncorked</b><span>For shoppers and brands. Ends with "Shop the 2026 favorites" and "Sell your brand on ReserveBar".</span><em>Open mockup</em></a></div>
