@@ -135,3 +135,36 @@
 .uc .static{border:1px solid var(--line);color:var(--body-ink)}
 .uc .static h2{color:#fff}
 @media (max-width:420px){.uc h1{font-size:48px}.uc h2{font-size:27px}.uc .big{font-size:80px}.uc .q{font-size:17px}}
+/* Softer, Wrapped-style layer: white and orange screens between the black ones, rounded chips, soft shapes */
+.uc{--soft:#5C5C60;--wash:#F2F2F3}
+.uc .stage{border-radius:30px}
+.uc .s{isolation:isolate}
+.uc .s::after{content:"";position:absolute;z-index:-1;width:340px;height:340px;border-radius:50%;right:-130px;bottom:-130px;background:#161618;pointer-events:none}
+.uc .s:nth-of-type(3n)::after{right:auto;bottom:auto;left:-150px;top:-110px;width:300px;height:300px}
+.uc .s:nth-of-type(3n+1)::after{bottom:auto;top:140px;right:-90px;width:230px;height:230px}
+.uc .cream,.uc .paper{background:#FFFFFF;color:#0B0B0C}
+.uc .cream::after,.uc .paper::after{background:var(--wash)}
+.uc .gold::after{background:rgba(11,11,12,.09)}
+.uc .cream h1,.uc .cream h2,.uc .paper h1,.uc .paper h2,.uc .cream .big,.uc .paper .big,.uc .cream .tile .k,.uc .paper .tile .k,.uc .cream .answer .k,.uc .paper .answer .k{color:#0B0B0C}
+.uc .cream .sub,.uc .paper .sub,.uc .cream .src,.uc .paper .src,.uc .cream .rank small,.uc .paper .rank small,.uc .cream .hb,.uc .paper .hb{color:var(--soft)}
+.uc .cream .hb .v,.uc .paper .hb .v,.uc .cream .rank b,.uc .paper .rank b{color:#0B0B0C}
+.uc .cream .rank .n,.uc .paper .rank .n{color:#F45D0C}
+.uc .cream .rank li,.uc .paper .rank li{border-color:#E6E6E8}
+.uc .cream .tile,.uc .paper .tile,.uc .cream .q,.uc .paper .q{background:var(--wash);border-color:transparent}
+.uc .cream .hb .t,.uc .paper .hb .t{background:#EDEDEF}
+.uc h1,.uc h2{letter-spacing:-.02em}
+.uc .eyebrow{display:inline-flex;align-self:flex-start;align-items:center;gap:7px;padding:6px 12px 6px 10px;border-radius:999px;background:#1A1A1C;color:#FF6A1F;letter-spacing:.1em}
+.uc .eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:#F45D0C}
+.uc .cream .eyebrow,.uc .paper .eyebrow{background:#0B0B0C;color:#fff}
+.uc .gold .eyebrow{background:#0B0B0C;color:#fff}
+.uc .gold .eyebrow::before{background:#fff}
+.uc .eyebrow[style]{background:none;padding:0}.uc .eyebrow[style]::before{display:none}
+.uc .tile{border-radius:20px;padding:16px}
+.uc .q{border-left:0;border-radius:20px;padding:14px 18px}
+.uc .opt{border-radius:999px;padding:12px 18px}
+.uc .hb .t{height:22px;border-radius:999px}.uc .hb .t i{border-radius:999px}
+.uc .heat .c{border-radius:4px}
+.uc .stage[data-tone="light"] .bars span{background:rgba(11,11,12,.14)}
+.uc .stage[data-tone="light"] .bars span i{background:#0B0B0C}
+.uc .stage[data-tone="light"] .hint{color:#0B0B0C}
+.uc .static{border-radius:28px}
