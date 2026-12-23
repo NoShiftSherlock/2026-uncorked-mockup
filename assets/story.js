@@ -1,0 +1,143 @@
+// 2026, Uncorked: builds the tap-through story into #uc-stage. The last screen changes by site (data-site="accelpay" or "reservebar").
+(function(){
+  var root=document.getElementById('uc-stage'); if(!root) return;
+  var site=root.getAttribute('data-site');
+  var SRC='AccelPay, ReserveBar and Minibar orders, 2026.';
+
+  var endScreen = site==='reservebar'
+    ? '<section class="s dark" data-tone="dark"><div class="eyebrow">Thank you</div><h2>Here\'s to 2027.</h2>'+
+      '<p class="sub" style="font-size:18px">Thanks for being part of the year. The bottles that made 2026 are a click away.</p>'+
+      '<div class="ctas push"><a class="cta" href="#shop">Shop the 2026 favorites</a><a class="cta ghost" href="#brands">Sell your brand on ReserveBar</a><button class="cta ghost" type="button" data-share>Share this</button></div>'+
+      '<p class="fine">Please enjoy responsibly. You must be 21 or older to purchase alcohol.</p></section>'
+    : '<section class="s dark" data-tone="dark"><div class="eyebrow">Thank you</div><h2>Here\'s to 2027.</h2>'+
+      '<p class="sub" style="font-size:18px">Thanks for being part of the year. Let\'s plan the launches, gifting moments and drops that come next.</p>'+
+      '<div class="ctas push"><a class="cta" href="#schedule-demo">Plan your 2027 launches</a><a class="cta ghost" href="#holiday-report">Get the 2026 holiday report</a><button class="cta ghost" type="button" data-share>Share this</button></div>'+
+      '<p class="fine">Please enjoy responsibly. 21+ only.</p></section>';
+
+  root.innerHTML =
+  '<div class="bars"></div>'+
+  '<section class="s dark" data-tone="dark"><div class="eyebrow">AccelPay · ReserveBar · Minibar</div><h1>2026, Uncorked</h1>'+
+    '<p class="sub" style="font-size:19px">Here\'s how the year poured out. The bottles, the gifts, the busiest days and the notes people sent with them.</p>'+
+    '<p class="push sub">Tap to start</p><p class="src">'+SRC+'</p></section>'+
+
+  '<section class="s cream guess" data-tone="light"><div class="eyebrow">Your guess</div><h2>What was the most-ordered bottle of 2026?</h2><div class="opts">'+
+    '<button class="opt" type="button">Tito\'s Handmade Vodka</button><button class="opt" type="button" data-right>Veuve Clicquot Yellow Label</button>'+
+    '<button class="opt" type="button">Don Julio 1942</button><button class="opt" type="button">Buffalo Trace Bourbon</button></div>'+
+    '<div class="answer"><div class="k">Veuve Clicquot</div><p class="sub">Yellow Label showed up in more orders than any other bottle. Its Puffy bottle holder edition also set off the busiest day of the year.</p></div></section>'+
+
+  '<section class="s paper" data-tone="light"><div class="eyebrow">Top sellers</div><h2>The bottles that brought in the most</h2><ol class="rank">'+
+    '<li><span class="n">1</span><span><b>Don Julio 1942, FIFA World Cup Edition</b><small>The year\'s top seller</small></span></li>'+
+    '<li><span class="n">2</span><span><b>Veuve Clicquot Yellow Label</b><small>The most-ordered bottle</small></span></li>'+
+    '<li><span class="n">3</span><span><b>Casa Dragones Cristalino</b><small>Crystal-clear sipping tequila</small></span></li>'+
+    '<li><span class="n">4</span><span><b>SirDavis American Whisky</b><small>The top whiskey of the year</small></span></li>'+
+    '<li><span class="n">5</span><span><b>Johnnie Walker Blue Label</b><small>The classic gift bottle</small></span></li></ol>'+
+    '<p class="src">Ranked by sales. Accessories and water excluded.</p></section>'+
+
+  '<section class="s dark" data-tone="dark"><div class="eyebrow">Category of the year</div><div class="big">40%</div><h2>of sales were whiskey. Tequila came second.</h2><div class="hbars">'+
+    '<div class="hb"><span>Whiskey</span><span class="t"><i style="width:100%"></i></span><span class="v">40%</span></div>'+
+    '<div class="hb"><span>Tequila, mezcal</span><span class="t"><i style="width:50.6%"></i></span><span class="v">20%</span></div>'+
+    '<div class="hb"><span>Champagne</span><span class="t"><i style="width:35.9%"></i></span><span class="v">14%</span></div>'+
+    '<div class="hb"><span>Cognac, brandy</span><span class="t"><i class="soft" style="width:14.2%"></i></span><span class="v">6%</span></div>'+
+    '<div class="hb"><span>Wine</span><span class="t"><i class="soft" style="width:12.4%"></i></span><span class="v">5%</span></div></div>'+
+    '<p class="src">Share of 2026 sales. Whiskey includes bourbon, rye and Scotch.</p></section>'+
+
+  '<section class="s gold guess" data-tone="gold"><div class="eyebrow">Your guess</div><h2>How many Champagne orders were sent as a gift?</h2><div class="opts">'+
+    '<button class="opt" type="button">1 in 10</button><button class="opt" type="button">1 in 4</button><button class="opt" type="button" data-right>1 in 2</button></div>'+
+    '<div class="answer"><div class="k">Half of them.</div><p class="sub">Champagne was the most-gifted category of the year. Across everything, about 1 in 5 orders was a gift.</p></div></section>'+
+
+  '<section class="s dark" data-tone="dark"><div class="eyebrow">What people wrote</div><h2>The gift notes of 2026</h2><div class="duo">'+
+    '<div class="tile"><div class="k">26%</div><p>said thank you</p></div><div class="tile"><div class="k">26%</div><p>said cheers</p></div>'+
+    '<div class="tile"><div class="k">19%</div><p>were for a birthday</p></div><div class="tile"><div class="k">17%</div><p>said congrats</p></div></div>'+
+    '<p class="sub">And some of them were very funny.</p><p class="src">Share of gift messages using each word. A note can count twice.</p></section>'+
+
+  '<section class="s cream" data-tone="light"><div class="eyebrow">Real gift notes, names removed</div><div class="quotes">'+
+    '<div class="q">\u201cYou deserve this tequila. Not because you made good decisions, but because you survived the bad ones.\u201d</div>'+
+    '<div class="q">\u201cI don\'t think I can legally pay for your therapy.\u201d</div>'+
+    '<div class="q">\u201cSip responsibly. Text me irresponsibly.\u201d</div>'+
+    '<div class="q">\u201cPer our agreement, here is our first installment payment.\u201d</div></div></section>'+
+
+  '<section class="s dark" data-tone="dark"><div class="eyebrow">Real gift notes, names removed</div><div class="quotes">'+
+    '<div class="q">\u201cSorry I missed your birthday, had too much bourbon. Hope you enjoy!\u201d</div>'+
+    '<div class="q">\u201cHappy 60th, Dad. You may be old, but so is the whiskey.\u201d</div>'+
+    '<div class="q">\u201cSorry I quit! Hope this helps.\u201d</div>'+
+    '<div class="q">\u201cThank you for all your hard work on my behalf. I hope we don\'t have to work together in the future!\u201d</div></div></section>'+
+
+  '<section class="s paper guess" data-tone="light"><div class="eyebrow">Your guess</div><h2>Which brought in more orders?</h2><div class="opts">'+
+    '<button class="opt" type="button">The two weeks before Mother\'s Day</button><button class="opt" type="button" data-right>The two weeks before Father\'s Day</button></div>'+
+    '<div class="answer"><div class="k">Father\'s Day, by 12%.</div><p class="sub">Dad came out ahead. Mom\'s gifts leaned a little more toward Champagne.</p></div></section>'+
+
+  '<section class="s gold" data-tone="gold"><div class="eyebrow">Busiest day of the year</div><h2>Thursday, January 29</h2>'+
+    '<p class="sub" style="font-size:18px">The day Veuve Clicquot\'s Puffy bottle holder edition dropped. It was the most-ordered item that day, nearly three times the next one.</p>'+
+    '<div class="duo push"><div class="tile"><div class="k">Fri</div><p>busiest day of the week, with Thursday right behind</p></div><div class="tile"><div class="k">Sun</div><p>quietest day of the week</p></div></div>'+
+    '<p class="src">'+SRC+'</p></section>'+
+
+  '<section class="s dark" data-tone="dark"><div class="eyebrow">When people order</div><h2>Afternoons, all week. Friday at 4pm most of all.</h2>'+
+    '<div class="heat" role="img" aria-label="Orders by day of week and hour. Busiest from 11am to 6pm on weekdays, peaking Friday at 4pm. Quietest overnight."></div>'+
+    '<p class="sub">Shoppers order from their desks. Weekday afternoons from noon to 6pm carry the week.</p><p class="src">Relative order volume by day and hour, Eastern time.</p></section>'+
+
+  '<section class="s paper" data-tone="light"><div class="eyebrow">Where it went</div><h2>New York ordered the most. By a lot.</h2><div class="hbars">'+
+    '<div class="hb"><span>New York</span><span class="t"><i style="width:100%"></i></span><span class="v">25%</span></div>'+
+    '<div class="hb"><span>California</span><span class="t"><i style="width:42.5%"></i></span><span class="v">11%</span></div>'+
+    '<div class="hb"><span>Florida</span><span class="t"><i style="width:30.2%"></i></span><span class="v">8%</span></div>'+
+    '<div class="hb"><span>N. Carolina</span><span class="t"><i class="soft" style="width:23%"></i></span><span class="v">6%</span></div>'+
+    '<div class="hb"><span>Pennsylvania</span><span class="t"><i class="soft" style="width:17.2%"></i></span><span class="v">4%</span></div></div>'+
+    '<p class="sub">Top cities: New York, Brooklyn, Chicago, Miami and Washington, DC.</p><p class="src">Share of orders by ship-to state, Minibar delivery included.</p></section>'+
+
+  '<section class="s dark" data-tone="dark"><div class="eyebrow">Pre-sale of the year</div><h2>Wild Turkey Austin Nichols Archives Gold Foil</h2><div class="big">1,600+</div>'+
+    '<p class="sub">bottles claimed before release. The Macallan Time : Space Sherry Cask took second.</p><p class="src">Pre-order bottles, 2026.</p></section>'+
+
+  '<section class="s dark" data-tone="dark"><div class="eyebrow">Brand stores, built with AccelPay</div><div class="big">90</div><h2>new brand stores made their first sale in 2026.</h2><div class="duo">'+
+    '<div class="tile"><div class="k">6 days</div><p>from first order to $10K, the fastest of the year</p></div><div class="tile"><div class="k">26 days</div><p>from first order to $100K</p></div></div>'+
+    '<p class="src">AccelPay brand stores. Days counted from each brand\'s first order.</p></section>'+
+
+  '<section class="s paper" data-tone="light"><div class="eyebrow">Getting the word out</div><div class="big">55.5M</div><h2>emails delivered to ReserveBar shoppers.</h2>'+
+    '<p class="sub">Plus about 3.3 million texts. For brands, a text earned 3.3 times what an email did.</p><p class="src">ReserveBar email and text campaigns, 2026.</p></section>'+
+
+  '<section class="s dark" data-tone="dark"><div class="eyebrow">On social</div><div class="big">16.6M</div><h2>impressions. These were the posts people stopped for.</h2><ol class="rank tight">'+
+    '<li><span class="n">1</span><span><b>Gentleman\'s Cut release</b> <small>January</small></span></li>'+
+    '<li><span class="n">2</span><span><b>Gray Whale, Taste of the Coast</b> <small>May</small></span></li>'+
+    '<li><span class="n">3</span><span><b>Edmond\'s Honor Bourbon release</b> <small>May</small></span></li>'+
+    '<li><span class="n">4</span><span><b>Spooky cocktails with Crystal Head</b> <small>October</small></span></li>'+
+    '<li><span class="n">5</span><span><b>Rare Character Single Barrel Rye</b> <small>April</small></span></li>'+
+    '<li><span class="n">6</span><span><b>Dohba Mezcal collab post</b> <small>September</small></span></li>'+
+    '<li><span class="n">7</span><span><b>Barrell Craft Spirits Foundation Single Barrel</b> <small>February</small></span></li>'+
+    '<li><span class="n">8</span><span><b>Rare Character Single Barrel Bourbon</b> <small>March</small></span></li></ol>'+
+    '<p class="src">ReserveBar social, 2026.</p></section>'+
+
+  '<section class="s gold guess" data-tone="gold"><div class="eyebrow">Your guess</div><h2>Which cocktail was the recipe of the year?</h2><div class="opts">'+
+    '<button class="opt" type="button">Espresso Martini</button><button class="opt" type="button">Aperol Spritz</button><button class="opt" type="button" data-right>Margarita</button><button class="opt" type="button">Mojito</button></div>'+
+    '<div class="answer"><div class="k">The Margarita.</div><p class="sub">Cointreau\'s Original Margarita topped the list. Espresso Martinis showed up three times in the top ten.</p></div></section>'+
+
+  '<section class="s cream" data-tone="light"><div class="eyebrow">Top cocktails</div><h2>The ten recipes of 2026</h2><ol class="rank tight">'+
+    ['Cointreau Original Margarita','Grand Marnier Grand Old Fashioned','Ramazzotti Rosato Spritz','Mr Black Espresso Martini','Aperol Spritz','Van Gogh Double Espresso Martini','Bacardi Lime Mojito','Tanqueray Orange Blossom Fizz','Mozart Chocolate Espresso Martini','St-Germain Hugo Spritz']
+      .map(function(t,k){return '<li><span class="n">'+(k+1)+'</span><span><b>'+t+'</b></span></li>'}).join('')+
+    '</ol><p class="sub">Three spritzes and three Espresso Martinis made the list.</p><p class="src">Most-viewed cocktail recipes, 2026.</p></section>'+
+
+  '<section class="s paper" data-tone="light"><div class="eyebrow">Most-read stories</div><h2>What people read between pours</h2><ol class="rank tight">'+
+    ['Drink Holidays Calendar','Five Cocktails that Use Eggs','Irish Classic Cocktails','15 Trivia Facts About Spirits','Understanding Wine Ratings','The Complete Compendium of Celebrity Tequila','The Negroni Family Tree','Behind the Brand: Dan Aykroyd','Smoked Cocktails: Why and How to Make Them','The Making of Woodford Reserve Double Oaked Private Selections']
+      .map(function(t,k){return '<li><span class="n">'+(k+1)+'</span><span><b>'+t+'</b></span></li>'}).join('')+
+    '</ol><p class="src">Most-read articles, 2026.</p></section>'+
+
+  endScreen+
+  '<div class="hint">Tap right for next, left for back</div>';
+
+  // day-by-hour grid (Mon..Sun x 0..23 ET, relative)
+  var H=[[0.12,0.06,0.05,0.04,0.04,0.04,0.11,0.14,0.34,0.54,0.61,0.72,0.77,0.82,0.71,0.78,0.81,0.81,0.76,0.62,0.49,0.38,0.25,0.18],[0.11,0.09,0.05,0.03,0.05,0.07,0.11,0.19,0.35,0.6,0.57,0.75,0.84,0.89,0.86,0.83,0.8,0.83,0.83,0.6,0.49,0.38,0.28,0.18],[0.1,0.07,0.06,0.04,0.04,0.07,0.11,0.24,0.41,0.56,0.69,0.79,0.85,0.88,0.83,0.89,0.91,0.95,0.79,0.62,0.51,0.41,0.28,0.21],[0.14,0.12,0.07,0.04,0.04,0.05,0.13,0.25,0.41,0.53,0.7,0.84,0.81,0.97,0.83,0.88,0.83,0.86,0.81,0.68,0.52,0.42,0.29,0.24],[0.15,0.09,0.07,0.06,0.06,0.07,0.13,0.23,0.47,0.5,0.61,0.82,0.92,0.91,0.9,0.97,1.0,0.9,0.87,0.67,0.49,0.38,0.26,0.21],[0.17,0.09,0.06,0.04,0.03,0.06,0.07,0.17,0.26,0.43,0.45,0.58,0.55,0.7,0.72,0.7,0.75,0.8,0.72,0.58,0.49,0.47,0.26,0.18],[0.1,0.08,0.05,0.04,0.04,0.04,0.05,0.13,0.18,0.29,0.44,0.42,0.48,0.53,0.56,0.56,0.68,0.65,0.57,0.5,0.35,0.36,0.25,0.2]];
+  var D=['M','T','W','T','F','S','S'],heat=root.querySelector('.heat'),html='';
+  for(var d=0;d<7;d++){html+='<span class="lab">'+D[d]+'</span>';for(var h=0;h<24;h++){var v=H[d][h];html+='<span class="c'+(v===1?' peak':'')+'" style="background:rgba(184,146,74,'+(0.06+v*0.94).toFixed(2)+')"></span>';}}
+  heat.innerHTML=html+'<span></span><span class="hr">12a</span><span class="hr">6a</span><span class="hr">12p</span><span class="hr">6p</span>';
+
+  var screens=[].slice.call(root.querySelectorAll('.s')),bars=root.querySelector('.bars'),hint=root.querySelector('.hint'),i=0;
+  bars.innerHTML=screens.map(function(){return '<span><i></i></span>'}).join('');
+  var segs=[].slice.call(bars.children);
+  function show(n){i=Math.max(0,Math.min(screens.length-1,n));screens.forEach(function(s,k){s.classList.toggle('on',k===i);segs[k].classList.toggle('done',k<=i)});root.dataset.tone=screens[i].dataset.tone;hint.hidden=i>0;}
+  root.addEventListener('click',function(e){if(e.target.closest('button,a'))return;var r=root.getBoundingClientRect();show(e.clientX-r.left<r.width*0.3?i-1:i+1);});
+  document.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();show(i+1)}if(e.key==='ArrowLeft'){e.preventDefault();show(i-1)}});
+  var x0=null;
+  root.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+  root.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>50)show(dx<0?i+1:i-1)});
+  [].slice.call(root.querySelectorAll('.guess')).forEach(function(g){var opts=[].slice.call(g.querySelectorAll('.opt'));opts.forEach(function(o){o.addEventListener('click',function(){opts.forEach(function(x){x.disabled=true;if(x.hasAttribute('data-right'))x.classList.add('right')});if(!o.hasAttribute('data-right'))o.classList.add('wrong');g.classList.add('done');});});});
+  [].slice.call(root.querySelectorAll('[data-share]')).forEach(function(b){b.addEventListener('click',function(){var u=location.href;if(navigator.share){navigator.share({title:'2026, Uncorked',url:u}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(u);b.textContent='Link copied'}});});
+  var restart=document.querySelector('[data-restart]'); if(restart) restart.addEventListener('click',function(){show(0);root.scrollIntoView({behavior:'smooth',block:'center'})});
+  show(0);
+})();
