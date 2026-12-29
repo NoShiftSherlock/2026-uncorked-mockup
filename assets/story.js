@@ -78,9 +78,7 @@
   '<section class="s paper" data-tone="light"><div class="eyebrow">Where it went</div><h2>New York ordered the most. By a lot.</h2><div class="hbars">'+
     '<div class="hb"><span>New York</span><span class="t"><i style="width:100%"></i></span><span class="v">25%</span></div>'+
     '<div class="hb"><span>California</span><span class="t"><i style="width:42.5%"></i></span><span class="v">11%</span></div>'+
-    '<div class="hb"><span>Florida</span><span class="t"><i style="width:30.2%"></i></span><span class="v">8%</span></div>'+
-    '<div class="hb"><span>N. Carolina</span><span class="t"><i class="soft" style="width:23%"></i></span><span class="v">6%</span></div>'+
-    '<div class="hb"><span>Pennsylvania</span><span class="t"><i class="soft" style="width:17.2%"></i></span><span class="v">4%</span></div></div>'+
+    '<div class="hb"><span>Florida</span><span class="t"><i style="width:30.2%"></i></span><span class="v">8%</span></div></div>'+
     '<p class="sub">Top cities: New York, Brooklyn, Chicago, Miami and Washington, DC.</p><p class="src">Share of orders by ship-to state, Minibar delivery included.</p></section>'+
 
   '<section class="s dark" data-tone="dark"><div class="eyebrow">Pre-sale of the year</div><h2>Wild Turkey Austin Nichols Archives Gold Foil</h2><div class="big">1,600+</div>'+
