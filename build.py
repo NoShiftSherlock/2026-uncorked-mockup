@@ -1,6 +1,6 @@
 import pathlib
 D=pathlib.Path(__file__).parent
-FONTS='<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@600&family=Source+Sans+3:wght@400;600;700&family=Manrope:wght@400;600;700&display=swap">'
+FONTS='<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@600&family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:wght@400;600;700&family=Manrope:wght@400;600;700&display=swap">'
 BANNER='<div class="mock">Mockup for team review, not live. Numbers are Jan 1 to Nov 6, 2026 and get replaced by the full-year rerun on Jan 1. Buttons are placeholders.</div>'
 STATIC='''<section class="static" aria-label="2026, Uncorked in text">
 <h2>2026, Uncorked: the year in review</h2>
@@ -17,8 +17,8 @@ STATIC='''<section class="static" aria-label="2026, Uncorked in text">
 <p><button class="btn" type="button" data-restart>Play the story again</button></p>
 </section>'''
 STORY=lambda site:f'<div class="uc"><div class="wrap"><div class="top"><b style="letter-spacing:.12em;text-transform:uppercase;font-size:12px;color:#FF6A1F">2026, Uncorked</b><span>Tap or use arrow keys</span></div><div class="stage" id="uc-stage" data-site="{site}" data-tone="dark" aria-roledescription="story" aria-live="polite"></div>{STATIC}</div></div>'
-def page(title,desc,css,body,depth='../'):
-    return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>{title}</title><meta name="description" content="{desc}">{FONTS}<link rel="stylesheet" href="{depth}assets/story.css"><style>{css}
+def page(title,desc,css,body,depth='../',sheet='story.css'):
+    return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>{title}</title><meta name="description" content="{desc}">{FONTS}<link rel="stylesheet" href="{depth}assets/{sheet}"><style>{css}
 .mock{{background:#121213;color:#EEEEEE;border-bottom:1px solid #2A2A2C;font:600 13px/1.4 "Plus Jakarta Sans",Arial,sans-serif;text-align:center;padding:8px 16px}}</style></head><body>{BANNER}{body}<script src="{depth}assets/story.js"></script></body></html>'''
 
 AP_CSS='''body{margin:0;background:#fff;color:#120408;font-family:Manrope,Arial,sans-serif}
@@ -42,39 +42,68 @@ AP_BODY=f'''<header class="apnav"><img src="../assets/accelpay-wordmark.svg" alt
 <section class="apcta"><div><h2>Plan your 2027 launches</h2><p>Grow online sales on your own site and on the ReserveBar and Minibar marketplaces.</p></div><a href="#">Schedule demo</a></section>
 <footer class="apfoot"><span>© 2026 AccelPay. Part of Vesper Commerce.</span><span>Solutions · Resources · Blog · Pricing · Privacy</span></footer>'''
 
-RB_CSS='''body{margin:0;background:#f7f5f3;color:#353535;font-family:"Source Sans 3",Arial,sans-serif}
+RB_CSS='''body{margin:0;background:#fff;color:#212121;font-family:"Source Sans 3",Arial,sans-serif}
+.mock{background:#353535!important;color:#F7F5F3!important;border-color:#353535!important;font-family:"Source Sans 3",Arial,sans-serif!important}
 .rbpromo{background:#353535;color:#fff;text-align:center;font-size:13px;letter-spacing:.04em;padding:9px}
-.rbhead{background:#fff;border-bottom:1px solid #e6e1da}
+.rbhead{background:#fff;border-bottom:1px solid #eae5dd}
 .rbtop{max-width:1320px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:18px 32px;gap:20px}
 .rbsearch{flex:0 1 340px;border:1px solid #d9d3ca;border-radius:4px;padding:9px 12px;color:#999;font-size:14px}
 .rbicons{display:flex;gap:22px;font-size:14px}
 .rbmenu{max-width:1320px;margin:0 auto;display:flex;gap:30px;justify-content:center;padding:0 32px 14px;font-size:14px;letter-spacing:.06em;text-transform:uppercase;font-weight:600}
-.rbmenu span:last-child{color:#b59048}
-.rbhero{max-width:860px;margin:0 auto;padding:40px 24px 30px;text-align:center}
-.rbhero .crumb{font-size:13px;color:#616161;margin-bottom:12px;letter-spacing:.04em}
-.rbhero h1{font-family:"Cormorant Garamond",Georgia,serif;font-size:60px;line-height:1;font-weight:600;margin:0 0 12px}
-.rbhero p{font-size:18px;color:#616161;margin:0}
-.rbband{background:#0B0B0C;padding:40px 16px 56px}
-.rbshop{max-width:1180px;margin:0 auto 60px;padding:0 24px}
-.rbshop h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:38px;font-weight:600;text-align:center;margin:0 0 22px}
-.rbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
-.rbcard{background:#fff;border-radius:8px;padding:18px;display:grid;gap:8px;text-align:center}
-.rbcard .img{height:180px;border-radius:6px;background:linear-gradient(160deg,#ECE6DC,#D9C7A3);display:flex;align-items:center;justify-content:center;color:#6E675F;font-size:12px}
-.rbcard b{font-size:15px}.rbcard a{color:#b59048;font-weight:700;text-decoration:none;font-size:14px}
-.rbbrands{background:#353535;color:#fff;text-align:center;padding:50px 24px}
-.rbbrands h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:36px;font-weight:600;margin:0 0 8px}
-.rbbrands p{color:#cfc8bd;margin:0 0 18px}
-.rbbrands a{display:inline-block;background:#b59048;color:#1E1B17;font-weight:700;text-decoration:none;padding:13px 26px;border-radius:4px}
-.rbfoot{padding:32px;text-align:center;font-size:13px;color:#616161}
-@media(max-width:900px){.rbsearch,.rbmenu{display:none}.rbhero h1{font-size:44px}}'''
-CARDS=''.join(f'<div class="rbcard"><div class="img">product image</div><b>{n}</b><span class="sub">{s}</span><a href="#">Shop now</a></div>' for n,s in [("Veuve Clicquot Yellow Label","Most-ordered bottle of 2026"),("Don Julio 1942","Top seller of the year"),("Casa Dragones Cristalino","Top 5 of 2026"),("Johnnie Walker Blue Label","The classic gift bottle")])
+.art{max-width:880px;margin:0 auto;padding:36px 24px 20px}
+.crumb{font-size:13px;color:#616161;letter-spacing:.04em;margin-bottom:18px}.crumb b{color:#B59048;font-weight:600}
+.art h1{font-family:Cormorant,"Cormorant Garamond",Georgia,serif;font-size:58px;line-height:1.02;font-weight:600;margin:0 0 14px;font-variant-numeric:lining-nums}
+.art .dek{font-size:19px;color:#616161;margin:0 0 10px;line-height:1.5}
+.art .meta{font-size:13px;color:#616161;margin-bottom:30px}
+.art h2.sec{font-family:Cormorant,"Cormorant Garamond",Georgia,serif;font-size:38px;font-weight:600;margin:54px 0 10px;line-height:1.08}
+.art p.body{font-size:18px;line-height:1.6;margin:0 0 22px;color:#353535}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;margin:8px 0 10px}
+.note{font-size:13px;color:#616161;border-left:3px solid #B59048;padding:6px 12px;margin:10px 0 0;background:#F7F5F3}
+.rbbrands{background:#F7F5F3;text-align:center;padding:54px 24px;margin-top:60px}
+.rbbrands h2{font-family:Cormorant,"Cormorant Garamond",Georgia,serif;font-size:38px;font-weight:600;margin:0 0 8px}
+.rbbrands p{color:#616161;margin:0 auto 20px;max-width:620px;font-size:17px}
+.rbbrands a{display:inline-block;background:#B59048;color:#fff;font-weight:700;text-decoration:none;padding:13px 28px;border-radius:4px;letter-spacing:.04em;text-transform:uppercase;font-size:14px}
+.rbfoot{padding:32px;text-align:center;font-size:13px;color:#616161;background:#353535;color:#cfc8bd}
+@media(max-width:900px){.rbsearch,.rbmenu{display:none}.art h1{font-size:42px}.art h2.sec{font-size:31px}}'''
+def slots(*ns): return '<div class="pair">'+''.join(f'<div class="slot" data-screen="{n}"></div>' for n in ns)+'</div>'
 RB_BODY=f'''<div class="rbpromo">Same-day delivery and nationwide shipping</div>
 <header class="rbhead"><div class="rbtop"><img src="../assets/reservebar-logo.svg" alt="ReserveBar" width="145" height="20"><div class="rbsearch">Search spirits, wine and gifts</div><div class="rbicons"><span>Account</span><span>Cart</span></div></div>
-<div class="rbmenu"><span>Spirits</span><span>Wine</span><span>Champagne</span><span>Gifts</span><span>Personalization</span><span>Corporate</span><span>2026, Uncorked</span></div></header>
-<section class="rbhero"><div class="crumb">reservebar.com/experiences/2026-uncorked</div><h1>2026, Uncorked</h1><p>The bottles, the gifts, the busiest days and the notes people sent with them. Here's how 2026 poured out on ReserveBar and Minibar.</p></section>
-<div class="rbband">{STORY("reservebar")}</div>
-<section class="rbshop" id="shop"><h2>Shop the 2026 favorites</h2><div class="rbgrid">{CARDS}</div></section>
-<section class="rbbrands" id="brands"><h2>Sell your brand on ReserveBar</h2><p>List on ReserveBar.com and the Minibar Delivery app, or add our checkout to your own site. 3,500+ licensed retail stores shipping to 40+ states.</p><a href="#">Work with ReserveBar</a></section>
+<div class="rbmenu"><span>Spirits</span><span>Wine</span><span>Champagne</span><span>Gifts</span><span>Personalization</span><span>Corporate</span></div></header>
+<main class="uc"><article class="art">
+<div class="crumb">Home / Blogs / <b>Industry Insights</b> &nbsp;·&nbsp; reservebar.com/blogs/industry-insights/2026-uncorked</div>
+<h1>2026, Uncorked: the year in review</h1>
+<p class="dek">We looked back at a year of orders across ReserveBar.com, Minibar and the brand stores we run with AccelPay. Here's what sold, what was gifted, when people ordered, and what brands can plan around in 2027.</p>
+<div class="meta">Industry Insights · January 2027</div>
+{slots(0)}
+<h2 class="sec">The bottles of 2026</h2>
+<p class="body">Veuve Clicquot Yellow Label showed up in more orders than any other bottle, and its Puffy edition drop set off the busiest day of the year. Don Julio 1942's FIFA World Cup Edition brought in the most sales.</p>
+{slots(1,2)}
+<h2 class="sec">Whiskey led, tequila came second</h2>
+<p class="body">Whiskey was 40% of sales. Tequila and mezcal were 20%, and Champagne 14%.</p>
+{slots(3)}
+<h2 class="sec">Gifting drove Champagne</h2>
+<p class="body">About 1 in 5 orders went out as a gift. For Champagne it was half. And people wrote some great notes.</p>
+{slots(4,5)}{slots(6,7)}
+<h2 class="sec">When people ordered</h2>
+<p class="body">The two weeks before Father's Day beat the two weeks before Mother's Day by 12%. Weekday afternoons carried the week, and Friday at 4pm was the busiest hour.</p>
+{slots(8,9)}{slots(10)}
+<h2 class="sec">Where it shipped</h2>
+<p class="body">New York ordered the most by a wide margin, followed by California and Florida.</p>
+{slots(11)}
+<h2 class="sec">Pre-sales and new brand stores</h2>
+<p class="body">Pre-sales worked online. Wild Turkey Austin Nichols Archives Gold Foil had 1,600+ bottles claimed before release, with The Macallan Time : Space second. And nearly 100 brands had their first sales ever online with us.</p>
+{slots(12,13)}
+<h2 class="sec">Getting the word out</h2>
+<p class="body">For brands promoted to ReserveBar shoppers, a text earned 3.3 times what an email did.</p>
+{slots(14,15)}
+<h2 class="sec">What people mixed and read</h2>
+<p class="body">The Margarita was the recipe of the year, and three Espresso Martinis made the top ten.</p>
+{slots(16,17)}{slots(18)}
+<p class="note">In Sanity each story screen above is an image (section image + alt text with the stat), since the CMS can't run the interactive. The same story runs interactive on accelpay.io/2026-uncorked.</p>
+</article>
+<section class="rbbrands" id="brands"><h2>Sell your brand on ReserveBar</h2><p>List on ReserveBar.com and the Minibar Delivery app, or add our checkout to your own site. 3,500+ licensed retail stores shipping to 40+ states.</p><a href="#">Partner with us</a></section>
+<div class="stage" id="uc-stage" data-site="reservebar" data-mode="static" hidden></div>
+</main>
 <footer class="rbfoot">Please enjoy responsibly. You must be 21 or older to purchase alcohol. © 2026 ReserveBar</footer>'''
 
 IDX_CSS='''body{margin:0;background:#0B0B0C;color:#EEEEEE;font-family:"Plus Jakarta Sans",Arial,sans-serif}
@@ -87,10 +116,10 @@ ul{margin:0;padding-left:20px;display:grid;gap:6px}'''
 IDX_BODY='''<main><div style="font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#FF6A1F">Page mockups for team review</div><h1>2026, Uncorked</h1>
 <p>How the year-in-review story will look on each site at launch, the week of January 4. Tap through the story on either page; it works the same on phone and desktop.</p>
 <div class="cards"><a class="card" href="accelpay/"><b>accelpay.io/2026-uncorked</b><span>For brands. Ends with "Plan your 2027 launches" and the holiday report.</span><em>Open mockup</em></a>
-<a class="card" href="reservebar/"><b>reservebar.com/experiences/2026-uncorked</b><span>For shoppers and brands. Ends with "Shop the 2026 favorites" and "Sell your brand on ReserveBar".</span><em>Open mockup</em></a></div>
-<div><b>What changes before launch</b><ul><li>Every number is replaced by the full-year rerun (Jan 1 to Dec 31, 2026) on Jan 1.</li><li>The gift notes, the 55.5M email figure and the named pre-sale brands are still waiting on approval.</li><li>Product cards and buttons will link to the real pages.</li><li>The text version under each story stays, so search engines and screen readers can read the stats.</li></ul></div></main>'''
+<a class="card" href="reservebar/"><b>reservebar.com/blogs/industry-insights/2026-uncorked</b><span>For brands. An Industry Insights article in ReserveBar fonts and colors, with the story screens as images. Not linked from the homepage, gold bar or nav.</span><em>Open mockup</em></a></div>
+<div><b>What changes before launch</b><ul><li>Every number is replaced by the full-year rerun (Jan 1 to Dec 31, 2026) on Jan 1.</li><li>Kate and Shehryar signed off on the stats 12/29. Top states shows the top 3 only.</li><li>Buttons will link to the real pages.</li><li>The text version under each story stays, so search engines and screen readers can read the stats.</li></ul></div></main>'''
 
 (D/'index.html').write_text(page('2026, Uncorked: page mockups','Mockups for team review','\n'+IDX_CSS,IDX_BODY,depth=''))
 (D/'accelpay/index.html').write_text(page('2026, Uncorked | AccelPay','A year of online alcohol orders: what sold, what was gifted, and when people bought.',AP_CSS,AP_BODY))
-(D/'reservebar/index.html').write_text(page('2026, Uncorked | ReserveBar','How 2026 poured out on ReserveBar and Minibar.',RB_CSS,RB_BODY))
+(D/'reservebar/index.html').write_text(page('2026, Uncorked: the year in review | ReserveBar Industry Insights','What sold, what was gifted and when people ordered on ReserveBar and Minibar in 2026.',RB_CSS,RB_BODY,sheet='story-rb.css'))
 print('ok')

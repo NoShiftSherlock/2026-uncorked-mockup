@@ -1,13 +1,13 @@
 // 2026, Uncorked: builds the tap-through story into #uc-stage. The last screen changes by site (data-site="accelpay" or "reservebar").
 (function(){
   var root=document.getElementById('uc-stage'); if(!root) return;
-  var site=root.getAttribute('data-site');
-  var SRC='AccelPay, ReserveBar and Minibar orders, 2026.';
+  var site=root.getAttribute('data-site'), RB=site==='reservebar', MODE=root.getAttribute('data-mode');
+  var SRC=RB?'ReserveBar, Minibar and AccelPay orders, 2026.':'AccelPay, ReserveBar and Minibar orders, 2026.';
 
   var endScreen = site==='reservebar'
     ? '<section class="s dark" data-tone="dark"><div class="eyebrow">Thank you</div><h2>Here\'s to 2027.</h2>'+
-      '<p class="sub" style="font-size:18px">Thanks for being part of the year. The bottles that made 2026 are a click away.</p>'+
-      '<div class="ctas push"><a class="cta" href="#shop">Shop the 2026 favorites</a><a class="cta ghost" href="#brands">Sell your brand on ReserveBar</a><button class="cta ghost" type="button" data-share>Share this</button></div>'+
+      '<p class="sub" style="font-size:18px">Thanks to every brand that sold with us this year. Let\'s plan your launches, gifting moments and drops on ReserveBar.</p>'+
+      '<div class="ctas push"><a class="cta" href="#brands">Sell your brand on ReserveBar</a><button class="cta ghost" type="button" data-share>Share this</button></div>'+
       '<p class="fine">Please enjoy responsibly. You must be 21 or older to purchase alcohol.</p></section>'
     : '<section class="s dark" data-tone="dark"><div class="eyebrow">Thank you</div><h2>Here\'s to 2027.</h2>'+
       '<p class="sub" style="font-size:18px">Thanks for being part of the year. Let\'s plan the launches, gifting moments and drops that come next.</p>'+
@@ -16,7 +16,7 @@
 
   root.innerHTML =
   '<div class="bars"></div>'+
-  '<section class="s dark" data-tone="dark"><div class="eyebrow">AccelPay · ReserveBar · Minibar</div><h1>2026, Uncorked</h1>'+
+  '<section class="s dark" data-tone="dark"><div class="eyebrow">'+(RB?'ReserveBar · Minibar · AccelPay':'AccelPay · ReserveBar · Minibar')+'</div><h1>2026, Uncorked</h1>'+
     '<p class="sub" style="font-size:19px">Here\'s how the year poured out. The bottles, the gifts, the busiest days and the notes people sent with them.</p>'+
     '<p class="push sub">Tap to start</p><p class="src">'+SRC+'</p></section>'+
 
@@ -84,7 +84,7 @@
   '<section class="s dark" data-tone="dark"><div class="eyebrow">Pre-sale of the year</div><h2>Wild Turkey Austin Nichols Archives Gold Foil</h2><div class="big">1,600+</div>'+
     '<p class="sub">bottles claimed before release. The Macallan Time : Space Sherry Cask took second.</p><p class="src">Pre-order bottles, 2026.</p></section>'+
 
-  '<section class="s dark" data-tone="dark"><div class="eyebrow">Brand stores, built with AccelPay</div><div class="eyebrow" style="color:#FFFFFF;letter-spacing:.08em;font-size:15px">Nearly</div><div class="big" style="margin-top:-10px">100</div><h2>brands had their first sales ever online with us in 2026.</h2><div class="duo">'+
+  '<section class="s dark" data-tone="dark"><div class="eyebrow">Brand stores, built with AccelPay</div><div class="eyebrow" style="color:'+(RB?'#F7F5F3':'#FFFFFF')+';letter-spacing:.08em;font-size:15px">Nearly</div><div class="big" style="margin-top:-10px">100</div><h2>brands had their first sales ever online with us in 2026.</h2><div class="duo">'+
     '<div class="tile"><div class="k">6 days</div><p>from first order to $10K, the fastest of the year</p></div><div class="tile"><div class="k">26 days</div><p>from first order to $100K</p></div></div>'+
     '<p class="src">AccelPay brand stores. Days counted from each brand\'s first order.</p></section>'+
 
@@ -122,9 +122,15 @@
   // day-by-hour grid (Mon..Sun x 0..23 ET, relative)
   var H=[[0.12,0.06,0.05,0.04,0.04,0.04,0.11,0.14,0.34,0.54,0.61,0.72,0.77,0.82,0.71,0.78,0.81,0.81,0.76,0.62,0.49,0.38,0.25,0.18],[0.11,0.09,0.05,0.03,0.05,0.07,0.11,0.19,0.35,0.6,0.57,0.75,0.84,0.89,0.86,0.83,0.8,0.83,0.83,0.6,0.49,0.38,0.28,0.18],[0.1,0.07,0.06,0.04,0.04,0.07,0.11,0.24,0.41,0.56,0.69,0.79,0.85,0.88,0.83,0.89,0.91,0.95,0.79,0.62,0.51,0.41,0.28,0.21],[0.14,0.12,0.07,0.04,0.04,0.05,0.13,0.25,0.41,0.53,0.7,0.84,0.81,0.97,0.83,0.88,0.83,0.86,0.81,0.68,0.52,0.42,0.29,0.24],[0.15,0.09,0.07,0.06,0.06,0.07,0.13,0.23,0.47,0.5,0.61,0.82,0.92,0.91,0.9,0.97,1.0,0.9,0.87,0.67,0.49,0.38,0.26,0.21],[0.17,0.09,0.06,0.04,0.03,0.06,0.07,0.17,0.26,0.43,0.45,0.58,0.55,0.7,0.72,0.7,0.75,0.8,0.72,0.58,0.49,0.47,0.26,0.18],[0.1,0.08,0.05,0.04,0.04,0.04,0.05,0.13,0.18,0.29,0.44,0.42,0.48,0.53,0.56,0.56,0.68,0.65,0.57,0.5,0.35,0.36,0.25,0.2]];
   var D=['M','T','W','T','F','S','S'],heat=root.querySelector('.heat'),html='';
-  for(var d=0;d<7;d++){html+='<span class="lab">'+D[d]+'</span>';for(var h=0;h<24;h++){var v=H[d][h];html+='<span class="c'+(v===1?' peak':'')+'" style="background:rgba(255,255,255,'+(0.05+v*0.75).toFixed(2)+')"></span>';}}
+  for(var d=0;d<7;d++){html+='<span class="lab">'+D[d]+'</span>';for(var h=0;h<24;h++){var v=H[d][h];html+='<span class="c'+(v===1?' peak':'')+'" style="background:'+(RB?'rgba(181,144,72,'+(0.06+v*0.94).toFixed(2):'rgba(255,255,255,'+(0.05+v*0.75).toFixed(2))+')"></span>';}}
   heat.innerHTML=html+'<span></span><span class="hr">12a</span><span class="hr">6a</span><span class="hr">12p</span><span class="hr">6p</span>';
 
+  // static mode (reservebar.com Industry Insights article): no tapping. Each screen moves into its [data-screen="N"] slot with the guess answers shown; unslotted screens are dropped.
+  if(MODE==='static'){
+    [].slice.call(root.querySelectorAll('.guess')).forEach(function(g){g.classList.add('done');[].slice.call(g.querySelectorAll('.opt')).forEach(function(o){o.disabled=true;if(o.hasAttribute('data-right'))o.classList.add('right')})});
+    [].slice.call(root.querySelectorAll('.s')).forEach(function(sc,k){var slot=document.querySelector('[data-screen="'+k+'"]');if(slot){sc.classList.add('on');slot.appendChild(sc)}});
+    root.remove(); return;
+  }
   var screens=[].slice.call(root.querySelectorAll('.s')),bars=root.querySelector('.bars'),hint=root.querySelector('.hint'),i=0;
   bars.innerHTML=screens.map(function(){return '<span><i></i></span>'}).join('');
   var segs=[].slice.call(bars.children);
