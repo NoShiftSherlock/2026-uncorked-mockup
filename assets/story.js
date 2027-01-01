@@ -23,31 +23,31 @@
   '<section class="s cream guess" data-tone="light"><div class="eyebrow">Your guess</div><h2>What was the most-ordered bottle of 2026?</h2><div class="opts">'+
     '<button class="opt" type="button">Tito\'s Handmade Vodka</button><button class="opt" type="button" data-right>Veuve Clicquot Yellow Label</button>'+
     '<button class="opt" type="button">Don Julio 1942</button><button class="opt" type="button">Buffalo Trace Bourbon</button></div>'+
-    '<div class="answer"><div class="k">Veuve Clicquot</div><p class="sub">Yellow Label showed up in more orders than any other bottle. Its Puffy bottle holder edition also set off the busiest day of the year.</p></div></section>'+
+    '<div class="answer"><div class="k">Veuve Clicquot</div><p class="sub">Yellow Label showed up in more orders than any other bottle, and it brought in the most sales too.</p></div></section>'+
 
   '<section class="s paper" data-tone="light"><div class="eyebrow">Top sellers</div><h2>The bottles that brought in the most</h2><ol class="rank">'+
-    '<li><span class="n">1</span><span><b>Don Julio 1942, FIFA World Cup Edition</b><small>The year\'s top seller</small></span></li>'+
-    '<li><span class="n">2</span><span><b>Veuve Clicquot Yellow Label</b><small>The most-ordered bottle</small></span></li>'+
-    '<li><span class="n">3</span><span><b>Casa Dragones Cristalino</b><small>Crystal-clear sipping tequila</small></span></li>'+
-    '<li><span class="n">4</span><span><b>SirDavis American Whisky</b><small>The top whiskey of the year</small></span></li>'+
-    '<li><span class="n">5</span><span><b>Johnnie Walker Blue Label</b><small>The classic gift bottle</small></span></li></ol>'+
-    '<p class="src">Ranked by sales. Accessories and water excluded.</p></section>'+
+    '<li><span class="n">1</span><span><b>Veuve Clicquot Yellow Label</b><small>The most-ordered bottle, too</small></span></li>'+
+    '<li><span class="n">2</span><span><b>Don Julio 1942, FIFA World Cup Edition</b><small>The World Cup limited edition</small></span></li>'+
+    '<li><span class="n">3</span><span><b>The Macallan Sherry Oak 18, 2026 Release</b><small>The top whisky of the year</small></span></li>'+
+    '<li><span class="n">4</span><span><b>Johnnie Walker Blue Label</b><small>The classic gift bottle</small></span></li>'+
+    '<li><span class="n">5</span><span><b>SirDavis American Whisky</b><small>The top American whisky</small></span></li></ol>'+
+    '<p class="src">Ranked by ReserveBar and Minibar sales, 2026, including brand stores run by ReserveBar. Pre-orders, bulk orders, accessories and water excluded.</p></section>'+
 
-  '<section class="s dark" data-tone="dark"><div class="eyebrow">Category of the year</div><div class="big">40%</div><h2>of sales were whiskey. Tequila came second.</h2><div class="hbars">'+
-    '<div class="hb"><span>Whiskey</span><span class="t"><i style="width:100%"></i></span><span class="v">40%</span></div>'+
-    '<div class="hb"><span>Tequila, mezcal</span><span class="t"><i style="width:50.6%"></i></span><span class="v">20%</span></div>'+
-    '<div class="hb"><span>Champagne</span><span class="t"><i style="width:35.9%"></i></span><span class="v">14%</span></div>'+
-    '<div class="hb"><span>Cognac, brandy</span><span class="t"><i class="soft" style="width:14.2%"></i></span><span class="v">6%</span></div>'+
-    '<div class="hb"><span>Wine</span><span class="t"><i class="soft" style="width:12.4%"></i></span><span class="v">5%</span></div></div>'+
-    '<p class="src">Share of 2026 sales. Whiskey includes bourbon, rye and Scotch.</p></section>'+
+  '<section class="s dark" data-tone="dark"><div class="eyebrow">Category of the year</div><div class="big">46%</div><h2>of sales were whiskey. Tequila came second.</h2><div class="hbars">'+
+    '<div class="hb"><span>Whiskey</span><span class="t"><i style="width:100%"></i></span><span class="v">46%</span></div>'+
+    '<div class="hb"><span>Tequila, mezcal</span><span class="t"><i style="width:41.2%"></i></span><span class="v">19%</span></div>'+
+    '<div class="hb"><span>Champagne</span><span class="t"><i style="width:28.7%"></i></span><span class="v">13%</span></div>'+
+    '<div class="hb"><span>Cognac, brandy</span><span class="t"><i class="soft" style="width:11.2%"></i></span><span class="v">5%</span></div>'+
+    '<div class="hb"><span>Wine</span><span class="t"><i class="soft" style="width:10.6%"></i></span><span class="v">5%</span></div></div>'+
+    '<p class="src">Share of 2026 alcohol sales on ReserveBar, Minibar and brand stores run by ReserveBar. Whiskey includes bourbon, rye and Scotch. Champagne includes other sparkling wine.</p></section>'+
 
   '<section class="s gold guess" data-tone="gold"><div class="eyebrow">Your guess</div><h2>How many Champagne orders were sent as a gift?</h2><div class="opts">'+
     '<button class="opt" type="button">1 in 10</button><button class="opt" type="button">1 in 4</button><button class="opt" type="button" data-right>1 in 2</button></div>'+
-    '<div class="answer"><div class="k">Half of them.</div><p class="sub">Champagne was the most-gifted category of the year. Across everything, about 1 in 5 orders was a gift.</p></div></section>'+
+    '<div class="answer"><div class="k">Half of them.</div><p class="sub">Champagne was the most-gifted category of the year. Across everything, about 1 in 4 orders was a gift.</p></div></section>'+
 
   '<section class="s dark" data-tone="dark"><div class="eyebrow">What people wrote</div><h2>The gift notes of 2026</h2><div class="duo">'+
-    '<div class="tile"><div class="k">26%</div><p>said thank you</p></div><div class="tile"><div class="k">26%</div><p>said cheers</p></div>'+
-    '<div class="tile"><div class="k">19%</div><p>were for a birthday</p></div><div class="tile"><div class="k">17%</div><p>said congrats</p></div></div>'+
+    '<div class="tile"><div class="k">28%</div><p>said thank you</p></div><div class="tile"><div class="k">25%</div><p>said cheers</p></div>'+
+    '<div class="tile"><div class="k">23%</div><p>mentioned the holidays</p></div><div class="tile"><div class="k">14%</div><p>were for a birthday</p></div></div>'+
     '<p class="sub">And some of them were very funny.</p><p class="src">Share of gift messages using each word. A note can count twice.</p></section>'+
 
   '<section class="s cream" data-tone="light"><div class="eyebrow">Real gift notes, names removed</div><div class="quotes">'+
@@ -64,32 +64,32 @@
 
   '<section class="s paper guess" data-tone="light"><div class="eyebrow">Your guess</div><h2>Which brought in more orders?</h2><div class="opts">'+
     '<button class="opt" type="button">The two weeks before Mother\'s Day</button><button class="opt" type="button" data-right>The two weeks before Father\'s Day</button></div>'+
-    '<div class="answer"><div class="k">Father\'s Day, by 12%.</div><p class="sub">Dad came out ahead. Mom\'s gifts leaned a little more toward Champagne.</p></div></section>'+
+    '<div class="answer"><div class="k">Father\'s Day, by 10%.</div><p class="sub">Dad came out ahead. Mom\'s gifts leaned a little more toward Champagne.</p></div></section>'+
 
-  '<section class="s gold" data-tone="gold"><div class="eyebrow">Busiest day of the year</div><h2>Thursday, January 29</h2>'+
-    '<p class="sub" style="font-size:18px">The day Veuve Clicquot\'s Puffy bottle holder edition dropped. It was the most-ordered item that day, nearly three times the next one.</p>'+
+  '<section class="s gold" data-tone="gold"><div class="eyebrow">Busiest day of the year</div><h2>Thursday, December 10</h2>'+
+    '<p class="sub" style="font-size:18px">The day the Smirnoff Ice Holiday Box dropped. Most of its orders came in between 5pm and 8pm, in the middle of the holiday gifting rush.</p>'+
     '<div class="duo push"><div class="tile"><div class="k">Fri</div><p>busiest day of the week, with Thursday right behind</p></div><div class="tile"><div class="k">Sun</div><p>quietest day of the week</p></div></div>'+
-    '<p class="src">'+SRC+'</p></section>'+
+    '<p class="src">ReserveBar and Minibar orders, 2026, including brand stores run by ReserveBar. Day-of-week pattern leaves out the Dec 10 drop and corporate orders.</p></section>'+
 
   '<section class="s dark" data-tone="dark"><div class="eyebrow">When people order</div><h2>Afternoons, all week. Friday at 4pm most of all.</h2>'+
     '<div class="heat" role="img" aria-label="Orders by day of week and hour. Busiest from 11am to 6pm on weekdays, peaking Friday at 4pm. Quietest overnight."></div>'+
-    '<p class="sub">Shoppers order from their desks. Weekday afternoons from noon to 6pm carry the week.</p><p class="src">Relative order volume by day and hour, Eastern time.</p></section>'+
+    '<p class="sub">Shoppers order from their desks. Weekday afternoons from noon to 6pm carry the week.</p><p class="src">Relative ReserveBar and Minibar order volume by day and hour, 2026, Eastern time. Leaves out the Dec 10 drop and corporate orders.</p></section>'+
 
   '<section class="s paper" data-tone="light"><div class="eyebrow">Where it went</div><h2>New York ordered the most. By a lot.</h2><div class="hbars">'+
-    '<div class="hb"><span>New York</span><span class="t"><i style="width:100%"></i></span><span class="v">25%</span></div>'+
-    '<div class="hb"><span>California</span><span class="t"><i style="width:42.5%"></i></span><span class="v">11%</span></div>'+
-    '<div class="hb"><span>Florida</span><span class="t"><i style="width:30.2%"></i></span><span class="v">8%</span></div></div>'+
-    '<p class="sub">Top cities: New York, Brooklyn, Chicago, Miami and Washington, DC.</p><p class="src">Share of orders by ship-to state, Minibar delivery included.</p></section>'+
+    '<div class="hb"><span>New York</span><span class="t"><i style="width:100%"></i></span><span class="v">20%</span></div>'+
+    '<div class="hb"><span>California</span><span class="t"><i style="width:60.5%"></i></span><span class="v">12%</span></div>'+
+    '<div class="hb"><span>Florida</span><span class="t"><i style="width:42.6%"></i></span><span class="v">8%</span></div></div>'+
+    '<p class="sub">Top cities: New York, Brooklyn, Chicago, Los Angeles and Miami.</p><p class="src">Share of ReserveBar and Minibar orders by ship-to state, including brand stores run by ReserveBar.</p></section>'+
 
   '<section class="s dark" data-tone="dark"><div class="eyebrow">Pre-sale of the year</div><h2>Wild Turkey Austin Nichols Archives Gold Foil</h2><div class="big">1,600+</div>'+
-    '<p class="sub">bottles claimed before release. The Macallan Time : Space Sherry Cask took second.</p><p class="src">Pre-order bottles, 2026.</p></section>'+
+    '<p class="sub">bottles claimed before release. Woodford Reserve\'s 2026 Kentucky Derby bottle and The Macallan Time : Space Sherry Cask drew big pre-sales too.</p><p class="src">Pre-order bottles, 2026.</p></section>'+
 
-  '<section class="s dark" data-tone="dark"><div class="eyebrow">Brand stores, built with AccelPay</div><div class="eyebrow" style="color:'+(RB?'#F7F5F3':'#FFFFFF')+';letter-spacing:.08em;font-size:15px">Nearly</div><div class="big" style="margin-top:-10px">100</div><h2>brands had their first sales ever online with us in 2026.</h2><div class="duo">'+
+  '<section class="s dark" data-tone="dark"><div class="eyebrow">Brand stores, built with AccelPay</div><div class="eyebrow" style="color:'+(RB?'#F7F5F3':'#FFFFFF')+';letter-spacing:.08em;font-size:15px">Nearly</div><div class="big" style="margin-top:-10px">100</div><h2>brands launched their online stores with us in 2026.</h2><div class="duo">'+
     '<div class="tile"><div class="k">6 days</div><p>from first order to $10K, the fastest of the year</p></div><div class="tile"><div class="k">26 days</div><p>from first order to $100K</p></div></div>'+
     '<p class="src">AccelPay brand stores. Days counted from each brand\'s first order.</p></section>'+
 
   '<section class="s paper" data-tone="light"><div class="eyebrow">Getting the word out</div><div class="big">55.5M</div><h2>emails delivered to ReserveBar shoppers.</h2>'+
-    '<p class="sub">Plus about 3.3 million texts. For brands, a text earned 3.3 times what an email did.</p><p class="src">ReserveBar email and text campaigns, 2026.</p></section>'+
+    '<p class="sub">Plus about 3.3 million texts. For brands, a text earned 3.3 times what an email did.</p><p class="src">ReserveBar email and text campaigns, Jan 1 to Nov 6, 2026.</p></section>'+
 
   '<section class="s dark" data-tone="dark"><div class="eyebrow">On social</div><div class="big">16.6M</div><h2>impressions. These were the posts people stopped for.</h2><ol class="rank tight">'+
     '<li><span class="n">1</span><span><b>Gentleman\'s Cut release</b> <small>January</small></span></li>'+
@@ -120,7 +120,7 @@
   '<div class="hint">Tap right for next, left for back</div>';
 
   // day-by-hour grid (Mon..Sun x 0..23 ET, relative)
-  var H=[[0.12,0.06,0.05,0.04,0.04,0.04,0.11,0.14,0.34,0.54,0.61,0.72,0.77,0.82,0.71,0.78,0.81,0.81,0.76,0.62,0.49,0.38,0.25,0.18],[0.11,0.09,0.05,0.03,0.05,0.07,0.11,0.19,0.35,0.6,0.57,0.75,0.84,0.89,0.86,0.83,0.8,0.83,0.83,0.6,0.49,0.38,0.28,0.18],[0.1,0.07,0.06,0.04,0.04,0.07,0.11,0.24,0.41,0.56,0.69,0.79,0.85,0.88,0.83,0.89,0.91,0.95,0.79,0.62,0.51,0.41,0.28,0.21],[0.14,0.12,0.07,0.04,0.04,0.05,0.13,0.25,0.41,0.53,0.7,0.84,0.81,0.97,0.83,0.88,0.83,0.86,0.81,0.68,0.52,0.42,0.29,0.24],[0.15,0.09,0.07,0.06,0.06,0.07,0.13,0.23,0.47,0.5,0.61,0.82,0.92,0.91,0.9,0.97,1.0,0.9,0.87,0.67,0.49,0.38,0.26,0.21],[0.17,0.09,0.06,0.04,0.03,0.06,0.07,0.17,0.26,0.43,0.45,0.58,0.55,0.7,0.72,0.7,0.75,0.8,0.72,0.58,0.49,0.47,0.26,0.18],[0.1,0.08,0.05,0.04,0.04,0.04,0.05,0.13,0.18,0.29,0.44,0.42,0.48,0.53,0.56,0.56,0.68,0.65,0.57,0.5,0.35,0.36,0.25,0.2]];
+  var H=[[0.12,0.07,0.05,0.04,0.03,0.04,0.09,0.15,0.32,0.54,0.7,0.75,0.77,0.83,0.79,0.76,0.84,0.87,0.8,0.7,0.58,0.48,0.33,0.23],[0.13,0.1,0.05,0.04,0.06,0.07,0.11,0.18,0.31,0.57,0.65,0.71,0.8,0.84,0.83,0.79,0.83,0.78,0.8,0.65,0.56,0.44,0.35,0.23],[0.14,0.07,0.06,0.05,0.04,0.07,0.11,0.21,0.35,0.56,0.66,0.77,0.78,0.92,0.72,0.78,0.87,0.9,0.8,0.72,0.57,0.44,0.33,0.25],[0.18,0.12,0.07,0.04,0.04,0.05,0.12,0.2,0.4,0.48,0.68,0.74,0.8,0.89,0.84,0.89,0.86,0.83,0.8,0.67,0.58,0.47,0.39,0.31],[0.18,0.1,0.08,0.07,0.05,0.05,0.12,0.21,0.42,0.51,0.66,0.8,0.92,0.83,0.89,0.94,1.0,0.94,0.85,0.66,0.54,0.4,0.35,0.26],[0.18,0.09,0.07,0.04,0.04,0.06,0.08,0.17,0.27,0.43,0.48,0.58,0.55,0.68,0.67,0.68,0.69,0.75,0.71,0.53,0.56,0.42,0.3,0.2],[0.13,0.09,0.07,0.04,0.04,0.04,0.06,0.11,0.2,0.31,0.43,0.46,0.52,0.57,0.57,0.57,0.71,0.65,0.6,0.53,0.41,0.4,0.31,0.22]];
   var D=['M','T','W','T','F','S','S'],heat=root.querySelector('.heat'),html='';
   for(var d=0;d<7;d++){html+='<span class="lab">'+D[d]+'</span>';for(var h=0;h<24;h++){var v=H[d][h];html+='<span class="c'+(v===1?' peak':'')+'" style="background:'+(RB?'rgba(181,144,72,'+(0.06+v*0.94).toFixed(2):'rgba(255,255,255,'+(0.05+v*0.75).toFixed(2))+')"></span>';}}
   heat.innerHTML=html+'<span></span><span class="hr">12a</span><span class="hr">6a</span><span class="hr">12p</span><span class="hr">6p</span>';

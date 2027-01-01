@@ -1,18 +1,18 @@
 import pathlib
 D=pathlib.Path(__file__).parent
 FONTS='<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@600&family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:wght@400;600;700&family=Manrope:wght@400;600;700&display=swap">'
-BANNER='<div class="mock">Mockup for team review, not live. Numbers are Jan 1 to Nov 6, 2026 and get replaced by the full-year rerun on Jan 1. Buttons are placeholders.</div>'
+BANNER='<div class="mock">Mockup for team review, not live. Numbers are full-year 2026 (Jan 1 to Dec 31), except email and text counts, which run through Nov 6. Buttons are placeholders.</div>'
 STATIC='''<section class="static" aria-label="2026, Uncorked in text">
 <h2>2026, Uncorked: the year in review</h2>
-<p class="sub">Orders across AccelPay brand stores, ReserveBar.com and Minibar in 2026.</p>
+<p class="sub">Orders on ReserveBar.com, Minibar and brand stores run by ReserveBar in 2026. The new brand store stats are from AccelPay.</p>
 <div class="grid">
-<div><h3>Bottles</h3><ul><li>Most-ordered bottle: Veuve Clicquot Yellow Label</li><li>Top seller: Don Julio 1942, FIFA World Cup Edition</li><li>Then Casa Dragones Cristalino, SirDavis American Whisky and Johnnie Walker Blue Label</li></ul></div>
-<div><h3>Categories</h3><ul><li>Whiskey: 40% of sales</li><li>Tequila and mezcal: 20%</li><li>Champagne: 14%</li><li>Cognac and brandy: 6%, wine: 5%</li></ul></div>
-<div><h3>Gifts</h3><ul><li>About 1 in 5 orders was a gift</li><li>Half of Champagne orders were gifts</li><li>Gift notes: 26% said thank you, 26% cheers, 19% birthday, 17% congrats</li></ul></div>
-<div><h3>Timing</h3><ul><li>Busiest day: Thursday, January 29 (Veuve Clicquot Puffy edition drop)</li><li>Busiest hour: Friday at 4pm. Weekday afternoons carry the week</li><li>Father's Day beat Mother's Day by 12%</li></ul></div>
-<div><h3>Places</h3><ul><li>New York: 25% of orders, then California 11% and Florida 8%</li><li>Top cities: New York, Brooklyn, Chicago, Miami, Washington, DC</li></ul></div>
+<div><h3>Bottles</h3><ul><li>Most-ordered bottle: Veuve Clicquot Yellow Label</li><li>Top seller by sales: also Veuve Clicquot Yellow Label</li><li>Then Don Julio 1942 FIFA World Cup Edition, The Macallan Sherry Oak 18 2026 Release, Johnnie Walker Blue Label and SirDavis American Whisky</li></ul></div>
+<div><h3>Categories</h3><ul><li>Whiskey: 46% of sales</li><li>Tequila and mezcal: 19%</li><li>Champagne and sparkling: 13%</li><li>Cognac and brandy: 5%, wine: 5%</li></ul></div>
+<div><h3>Gifts</h3><ul><li>About 1 in 4 orders was a gift</li><li>Half of Champagne orders were gifts</li><li>Gift notes: 28% said thank you, 25% cheers, 23% mentioned the holidays, 14% birthday</li></ul></div>
+<div><h3>Timing</h3><ul><li>Busiest day: Thursday, December 10 (Smirnoff Ice Holiday Box drop)</li><li>Busiest hour: Friday at 4pm. Weekday afternoons carry the week</li><li>Father's Day beat Mother's Day by 10%</li></ul></div>
+<div><h3>Places</h3><ul><li>New York: 20% of orders, then California 12% and Florida 8%</li><li>Top cities: New York, Brooklyn, Chicago, Los Angeles, Miami</li></ul></div>
 <div><h3>Drinks and reading</h3><ul><li>Recipe of the year: Cointreau Original Margarita</li><li>Pre-sale of the year: Wild Turkey Austin Nichols Archives Gold Foil, 1,600+ bottles</li><li>Most-read story: the Drink Holidays Calendar</li></ul></div>
-<div><h3>Brands</h3><ul><li>Nearly 100 brands had their first sales ever online with us in 2026</li><li>Fastest new store to $10K: 6 days. To $100K: 26 days</li></ul></div>
+<div><h3>Brands</h3><ul><li>Nearly 100 brands launched their online stores with us in 2026</li><li>Fastest new store to $10K: 6 days. To $100K: 26 days</li></ul></div>
 </div>
 <p><button class="btn" type="button" data-restart>Play the story again</button></p>
 </section>'''
@@ -76,22 +76,22 @@ RB_BODY=f'''<div class="rbpromo">Same-day delivery and nationwide shipping</div>
 <div class="meta">Industry Insights · January 2027</div>
 {slots(0)}
 <h2 class="sec">The bottles of 2026</h2>
-<p class="body">Veuve Clicquot Yellow Label showed up in more orders than any other bottle, and its Puffy edition drop set off the busiest day of the year. Don Julio 1942's FIFA World Cup Edition brought in the most sales.</p>
+<p class="body">Veuve Clicquot Yellow Label showed up in more orders than any other bottle and brought in the most sales. Don Julio 1942's FIFA World Cup Edition came second by sales.</p>
 {slots(1,2)}
 <h2 class="sec">Whiskey led, tequila came second</h2>
-<p class="body">Whiskey was 40% of sales. Tequila and mezcal were 20%, and Champagne 14%.</p>
+<p class="body">Whiskey was 46% of sales. Tequila and mezcal were 19%, and Champagne and other sparkling wine 13%.</p>
 {slots(3)}
 <h2 class="sec">Gifting drove Champagne</h2>
-<p class="body">About 1 in 5 orders went out as a gift. For Champagne it was half. And people wrote some great notes.</p>
+<p class="body">About 1 in 4 orders went out as a gift. For Champagne it was half. And people wrote some great notes.</p>
 {slots(4,5)}{slots(6,7)}
 <h2 class="sec">When people ordered</h2>
-<p class="body">The two weeks before Father's Day beat the two weeks before Mother's Day by 12%. Weekday afternoons carried the week, and Friday at 4pm was the busiest hour.</p>
+<p class="body">The two weeks before Father's Day beat the two weeks before Mother's Day by 10%. The busiest day of the year was Thursday, December 10, when the Smirnoff Ice Holiday Box dropped. Weekday afternoons carried the week, and Friday at 4pm was the busiest hour.</p>
 {slots(8,9)}{slots(10)}
 <h2 class="sec">Where it shipped</h2>
 <p class="body">New York ordered the most by a wide margin, followed by California and Florida.</p>
 {slots(11)}
 <h2 class="sec">Pre-sales and new brand stores</h2>
-<p class="body">Pre-sales worked online. Wild Turkey Austin Nichols Archives Gold Foil had 1,600+ bottles claimed before release, with The Macallan Time : Space second. And nearly 100 brands had their first sales ever online with us.</p>
+<p class="body">Pre-sales worked online. Wild Turkey Austin Nichols Archives Gold Foil had 1,600+ bottles claimed before release, and Woodford Reserve's 2026 Kentucky Derby bottle and The Macallan Time : Space drew big pre-sales too. And nearly 100 brands launched their online stores with us.</p>
 {slots(12,13)}
 <h2 class="sec">Getting the word out</h2>
 <p class="body">For brands promoted to ReserveBar shoppers, a text earned 3.3 times what an email did.</p>
@@ -117,7 +117,7 @@ IDX_BODY='''<main><div style="font-size:12px;font-weight:700;letter-spacing:.14e
 <p>How the year-in-review story will look on each site at launch, the week of January 4. Tap through the story on either page; it works the same on phone and desktop.</p>
 <div class="cards"><a class="card" href="accelpay/"><b>accelpay.io/2026-uncorked</b><span>For brands. Ends with "Plan your 2027 launches" and the holiday report.</span><em>Open mockup</em></a>
 <a class="card" href="reservebar/"><b>reservebar.com/blogs/industry-insights/2026-uncorked</b><span>For brands. An Industry Insights article in ReserveBar fonts and colors, with the story screens as images. Not linked from the homepage, gold bar or nav.</span><em>Open mockup</em></a></div>
-<div><b>What changes before launch</b><ul><li>Every number is replaced by the full-year rerun (Jan 1 to Dec 31, 2026) on Jan 1.</li><li>Kate and Shehryar signed off on the stats 12/29. Top states shows the top 3 only.</li><li>Buttons will link to the real pages.</li><li>The text version under each story stays, so search engines and screen readers can read the stats.</li></ul></div></main>'''
+<div><b>What changes before launch</b><ul><li>Numbers were updated to the full year on Jan 1. Email and text counts still need a refresh (currently through Nov 6).</li><li>Kate and Shehryar signed off on the stats 12/29. Top states shows the top 3 only.</li><li>Buttons will link to the real pages.</li><li>The text version under each story stays, so search engines and screen readers can read the stats.</li></ul></div></main>'''
 
 (D/'index.html').write_text(page('2026, Uncorked: page mockups','Mockups for team review','\n'+IDX_CSS,IDX_BODY,depth=''))
 (D/'accelpay/index.html').write_text(page('2026, Uncorked | AccelPay','A year of online alcohol orders: what sold, what was gifted, and when people bought.',AP_CSS,AP_BODY))
