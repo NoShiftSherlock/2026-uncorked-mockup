@@ -84,7 +84,7 @@
   '<section class="s dark" data-tone="dark"><div class="eyebrow">Pre-sale of the year</div><h2>Wild Turkey Austin Nichols Archives Gold Foil</h2><div class="big">1,600+</div>'+
     '<p class="sub">bottles claimed before release. Woodford Reserve\'s 2026 Kentucky Derby bottle and The Macallan Time : Space Sherry Cask drew big pre-sales too.</p><p class="src">Pre-order bottles, 2026.</p></section>'+
 
-  '<section class="s dark" data-tone="dark"><div class="eyebrow">Brand stores, built with AccelPay</div><div class="eyebrow" style="color:'+(RB?'#F7F5F3':'#FFFFFF')+';letter-spacing:.08em;font-size:15px">Nearly</div><div class="big" style="margin-top:-10px">100</div><h2>brands launched their online stores with us in 2026.</h2><div class="duo">'+
+  '<section class="s dark" data-tone="dark"><div class="eyebrow">Brand stores, built with AccelPay</div><div class="eyebrow" style="color:'+(RB?'#F7F5F3':'#FFFFFF')+';letter-spacing:.08em;font-size:15px">Nearly</div><div class="big" style="margin-top:-10px">100</div><h2>brands had their first sales ever online with us in 2026.</h2><div class="duo">'+
     '<div class="tile"><div class="k">6 days</div><p>from first order to $10K, the fastest of the year</p></div><div class="tile"><div class="k">26 days</div><p>from first order to $100K</p></div></div>'+
     '<p class="src">AccelPay brand stores. Days counted from each brand\'s first order.</p></section>'+
 

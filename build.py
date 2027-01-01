@@ -12,7 +12,7 @@ STATIC='''<section class="static" aria-label="2026, Uncorked in text">
 <div><h3>Timing</h3><ul><li>Busiest day: Thursday, December 10 (Smirnoff Ice Holiday Box drop)</li><li>Busiest hour: Friday at 4pm. Weekday afternoons carry the week</li><li>Father's Day beat Mother's Day by 10%</li></ul></div>
 <div><h3>Places</h3><ul><li>New York: 20% of orders, then California 12% and Florida 8%</li><li>Top cities: New York, Brooklyn, Chicago, Los Angeles, Miami</li></ul></div>
 <div><h3>Drinks and reading</h3><ul><li>Recipe of the year: Cointreau Original Margarita</li><li>Pre-sale of the year: Wild Turkey Austin Nichols Archives Gold Foil, 1,600+ bottles</li><li>Most-read story: the Drink Holidays Calendar</li></ul></div>
-<div><h3>Brands</h3><ul><li>Nearly 100 brands launched their online stores with us in 2026</li><li>Fastest new store to $10K: 6 days. To $100K: 26 days</li></ul></div>
+<div><h3>Brands</h3><ul><li>Nearly 100 brands had their first sales ever online with us in 2026</li><li>Fastest new store to $10K: 6 days. To $100K: 26 days</li></ul></div>
 </div>
 <p><button class="btn" type="button" data-restart>Play the story again</button></p>
 </section>'''
@@ -91,7 +91,7 @@ RB_BODY=f'''<div class="rbpromo">Same-day delivery and nationwide shipping</div>
 <p class="body">New York ordered the most by a wide margin, followed by California and Florida.</p>
 {slots(11)}
 <h2 class="sec">Pre-sales and new brand stores</h2>
-<p class="body">Pre-sales worked online. Wild Turkey Austin Nichols Archives Gold Foil had 1,600+ bottles claimed before release, and Woodford Reserve's 2026 Kentucky Derby bottle and The Macallan Time : Space drew big pre-sales too. And nearly 100 brands launched their online stores with us.</p>
+<p class="body">Pre-sales worked online. Wild Turkey Austin Nichols Archives Gold Foil had 1,600+ bottles claimed before release, and Woodford Reserve's 2026 Kentucky Derby bottle and The Macallan Time : Space drew big pre-sales too. And nearly 100 brands had their first sales ever online with us.</p>
 {slots(12,13)}
 <h2 class="sec">Getting the word out</h2>
 <p class="body">For brands promoted to ReserveBar shoppers, a text earned 3.3 times what an email did.</p>
