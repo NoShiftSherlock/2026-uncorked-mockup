@@ -88,8 +88,8 @@
     '<div class="tile"><div class="k">6 days</div><p>from first order to $10K, the fastest of the year</p></div><div class="tile"><div class="k">26 days</div><p>from first order to $100K</p></div></div>'+
     '<p class="src">AccelPay brand stores. Days counted from each brand\'s first order.</p></section>'+
 
-  '<section class="s paper" data-tone="light"><div class="eyebrow">Getting the word out</div><div class="big">55.5M</div><h2>emails delivered to ReserveBar shoppers.</h2>'+
-    '<p class="sub">Plus about 3.3 million texts. For brands, a text earned 3.3 times what an email did.</p><p class="src">ReserveBar email and text campaigns, Jan 1 to Nov 6, 2026.</p></section>'+
+  '<section class="s paper" data-tone="light"><div class="eyebrow">Getting the word out</div><div class="big">66.6M</div><h2>emails delivered to ReserveBar shoppers.</h2>'+
+    '<p class="sub">Plus about 3.5 million texts. For brands, a text earned 3.3 times what an email did.</p><p class="src">ReserveBar email and text campaigns, Jan 1 to Dec 31, 2026.</p></section>'+
 
   '<section class="s dark" data-tone="dark"><div class="eyebrow">On social</div><div class="big">16.6M</div><h2>impressions. These were the posts people stopped for.</h2><ol class="rank tight">'+
     '<li><span class="n">1</span><span><b>Gentleman\'s Cut release</b> <small>January</small></span></li>'+

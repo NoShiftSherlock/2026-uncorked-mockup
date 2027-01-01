@@ -1,7 +1,7 @@
 import pathlib
 D=pathlib.Path(__file__).parent
 FONTS='<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@600&family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:wght@400;600;700&family=Manrope:wght@400;600;700&display=swap">'
-BANNER='<div class="mock">Mockup for team review, not live. Numbers are full-year 2026 (Jan 1 to Dec 31), except email and text counts, which run through Nov 6. Buttons are placeholders.</div>'
+BANNER='<div class="mock">Mockup for team review, not live. Numbers are full-year 2026 (Jan 1 to Dec 31). Buttons are placeholders.</div>'
 STATIC='''<section class="static" aria-label="2026, Uncorked in text">
 <h2>2026, Uncorked: the year in review</h2>
 <p class="sub">Orders on ReserveBar.com, Minibar and brand stores run by ReserveBar in 2026. The new brand store stats are from AccelPay.</p>
@@ -117,7 +117,7 @@ IDX_BODY='''<main><div style="font-size:12px;font-weight:700;letter-spacing:.14e
 <p>How the year-in-review story will look on each site at launch, the week of January 4. Tap through the story on either page; it works the same on phone and desktop.</p>
 <div class="cards"><a class="card" href="accelpay/"><b>accelpay.io/2026-uncorked</b><span>For brands. Ends with "Plan your 2027 launches" and the holiday report.</span><em>Open mockup</em></a>
 <a class="card" href="reservebar/"><b>reservebar.com/blogs/industry-insights/2026-uncorked</b><span>For brands. An Industry Insights article in ReserveBar fonts and colors, with the story screens as images. Not linked from the homepage, gold bar or nav.</span><em>Open mockup</em></a></div>
-<div><b>What changes before launch</b><ul><li>Numbers were updated to the full year on Jan 1. Email and text counts still need a refresh (currently through Nov 6).</li><li>Kate and Shehryar signed off on the stats 12/29. Top states shows the top 3 only.</li><li>Buttons will link to the real pages.</li><li>The text version under each story stays, so search engines and screen readers can read the stats.</li></ul></div></main>'''
+<div><b>What changes before launch</b><ul><li>Numbers were updated to the full year on Jan 1. Email and text counts were updated too.</li><li>Kate and Shehryar signed off on the stats 12/29. Top states shows the top 3 only.</li><li>Buttons will link to the real pages.</li><li>The text version under each story stays, so search engines and screen readers can read the stats.</li></ul></div></main>'''
 
 (D/'index.html').write_text(page('2026, Uncorked: page mockups','Mockups for team review','\n'+IDX_CSS,IDX_BODY,depth=''))
 (D/'accelpay/index.html').write_text(page('2026, Uncorked | AccelPay','A year of online alcohol orders: what sold, what was gifted, and when people bought.',AP_CSS,AP_BODY))
